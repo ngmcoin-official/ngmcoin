@@ -1,25 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NGMCOIN - Official Website</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGMCOIN (nGmAgnify) | Official Website</title>
   <style>
-    body { font-family: Arial, sans-serif; background-color: #0f172a; color: #f8fafc; text-align: center; padding: 40px 20px; }
-    .card { max-width: 600px; margin: auto; background: #1e293b; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
-    .contract { background: #334155; padding: 12px; border-radius: 8px; word-break: break-all; font-family: monospace; font-size: 14px; }
-    a { color: #38bdf8; text-decoration: none; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #0b0f19; color: #f1f5f9; line-height: 1.6; padding: 20px; }
+    .container { max-width: 820px; margin: 0 auto; }
+    header { text-align: center; padding: 40px 20px; background: #111827; border-radius: 16px; border: 1px solid #1f2937; margin-bottom: 24px; }
+    header img { width: 96px; height: 96px; border-radius: 50%; margin-bottom: 16px; border: 2px solid #f59e0b; padding: 4px; background: #0b0f19; }
+    h1 { font-size: 2rem; color: #f59e0b; margin-bottom: 8px; }
+    .subtitle { color: #94a3b8; font-size: 1.05rem; max-width: 600px; margin: 0 auto 20px; }
+    .contract-box { background: #0b0f19; border: 1px solid #374151; padding: 12px 16px; border-radius: 10px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 100%; }
+    .contract-text { font-family: monospace; font-size: 0.85rem; color: #38bdf8; word-break: break-all; }
+    .btn { background: #f59e0b; color: #0b0f19; border: none; padding: 8px 16px; border-radius: 8px; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn:hover { background: #d97706; }
+    .card { background: #111827; border-radius: 16px; border: 1px solid #1f2937; padding: 24px; margin-bottom: 24px; }
+    h2 { color: #f59e0b; font-size: 1.35rem; margin-bottom: 14px; border-bottom: 1px solid #1f2937; padding-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .stat-box { background: #0b0f19; padding: 16px; border-radius: 12px; border: 1px solid #1f2937; }
+    .stat-title { color: #94a3b8; font-size: 0.85rem; }
+    .stat-value { font-size: 1.2rem; font-weight: bold; color: #f8fafc; margin-top: 4px; }
+    ul { list-style: none; }
+    ul li { padding: 8px 0; border-bottom: 1px solid #1f2937; color: #cbd5e1; }
+    ul li:last-child { border-bottom: none; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+    footer { text-align: center; color: #64748b; font-size: 0.85rem; padding: 20px 0; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <img src="logo.svg" alt="NGMCOIN Logo" width="64" height="64">
-    <h1>NGMCOIN (nGmAgnify)</h1>
-    <p>Official community token built on BNB Smart Chain (BEP-20).</p>
-    <h3>Contract Address:</h3>
-    <div class="contract">0x11E0696dDDD63076C399c3DD8C4975149E58CF2a</div>
-    <p style="margin-top: 25px;">Organization: <strong>NGMCOIN Foundation</strong></p>
-    <p>Official Contact: <a href="mailto:ngmcoin@gmail.com">ngmcoin@gmail.com</a></p>
-  </div> <p>Telegram: <a href="https://t.me/Ngmcoin14">t.me/Ngmcoin14</a></p>
-</body><p>
+  <div class="container">
+    <header>
+      <img src="logo.svg" alt="NGMCOIN Logo" />
+      <h1>NGMCOIN (nGmAgnify)</h1>
+      <p class="subtitle">A decentralized BEP-20 community token on BNB Smart Chain with a scarce fixed supply of 20,000,000 tokens.</p>
+      <div class="contract-box">
+        <span class="contract-text" id="contract">0x11E0696dDDD63076C399c3DD8C4975149E58CF2a</span>
+        <button class="btn" onclick="copyContract()">Copy Contract</button>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>Project Overview & Whitepaper Summary</h2>
+      <p style="color:#cbd5e1;">
+        NGMCOIN is designed to power fast, low-cost digital transactions and community-driven ecosystem initiatives on BNB Smart Chain. Unlike high-inflation tokens, NGMCOIN features a capped total supply of 20 million tokens with no minting function, ensuring transparency and long-term scarcity.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Tokenomics & Distribution</h2>
+      <div class="grid">
+        <div class="stat-box"><div class="stat-title">Token Name & Symbol</div><div class="stat-value">NGMCOIN (BEP-20)</div></div>
+        <div class="stat-box"><div class="stat-title">Total Fixed Supply</div><div class="stat-value">20,000,000 NGMCOIN</div></div>
+        <div class="stat-box"><div class="stat-title">Liquidity & Market (70%)</div><div class="stat-value">14,000,000 NGMCOIN</div></div>
+        <div class="stat-box"><div class="stat-title">Ecosystem & Marketing (30%)</div><div class="stat-value">6,000,000 NGMCOIN</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Roadmap</h2>
+      <ul>
+        <li><strong>Phase 1 — Foundation:</strong> Smart contract deployment & verification on BNB Smart Chain, official website launch, and community channel setup.</li>
+        <li><strong>Phase 2 — Liquidity & Trading:</strong> Initial liquidity pool launch on PancakeSwap (V2), liquidity lock verification, and DexScreener/GeckoTerminal listing.</li>
+        <li><strong>Phase 3 — Growth & Expansion:</strong> Community airdrop campaigns, strategic marketing, and ecosystem utility expansion.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Core Team & Official Channels</h2>
+      <p style="color:#cbd5e1; margin-bottom: 12px;">Managed by the <strong>NGMCOIN Core Team</strong>. Always verify official links below before interacting:</p>
+      <div class="links">
+        <a class="btn" id="tgLink" href="#" target="_blank">Official Telegram</a>
+        <a class="btn" id="bscLink" href="#" target="_blank">BscScan Explorer</a>
+        <a class="btn" id="gitLink" href="#" target="_blank">GitHub Repository</a>
+        <a class="btn" href="mailto:ngmcoin@gmail.com">ngmcoin@gmail.com</a>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 NGMCOIN Foundation. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    const p = "https://";
+    const ca = "0x11E0696dDDD63076C399c3DD8C4975149E58CF2a";
+    document.getElementById("tgLink").href = p + "t.me" + "/Ngmcoin14";
+    document.getElementById("bscLink").href = p + "bscscan.com" + "/token/" + ca;
+    document.getElementById("gitLink").href = p + "github.com" + "/ngmcoin-official/ngmcoin";
+
+    function copyContract() {
+      navigator.clipboard.writeText(ca);
+      alert("Contract Address Copied: " + ca);
+    }
+  </script>
+</body>
 </html>
