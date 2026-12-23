@@ -19,21 +19,19 @@
         body { background-color: var(--bg-dark); color: var(--text-main); line-height: 1.6; }
         a { text-decoration: none; color: inherit; }
         
-        /* Header */
         header {
             display: flex; justify-content: space-between; align-items: center;
             padding: 20px 8%; background: rgba(11, 14, 20, 0.95);
             border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100;
         }
         .logo-box { display: flex; align-items: center; gap: 12px; font-weight: bold; font-size: 1.4rem; color: var(--gold); }
-        .logo-box img { width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--gold); object-fit: cover; }
+        .logo-box img { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--gold); object-fit: contain; background: #000; padding: 2px; }
         nav { display: flex; gap: 25px; }
         nav a { color: var(--text-muted); font-weight: 500; transition: 0.3s; }
         nav a:hover { color: var(--gold); }
 
-        /* Hero Section */
         .hero { text-align: center; padding: 80px 8% 60px; max-width: 900px; margin: auto; }
-        .hero img { width: 130px; height: 130px; border-radius: 50%; border: 3px solid var(--gold); margin-bottom: 20px; box-shadow: 0 0 25px rgba(243, 186, 47, 0.3); }
+        .hero img { width: 140px; height: 140px; border-radius: 50%; border: 3px solid var(--gold); margin-bottom: 20px; box-shadow: 0 0 25px rgba(243, 186, 47, 0.3); object-fit: contain; background: #000; padding: 5px; }
         .hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
         .hero h1 span { color: var(--gold); }
         .hero p { color: var(--text-muted); font-size: 1.15rem; margin-bottom: 30px; }
@@ -45,7 +43,6 @@
         .btn-outline { background: transparent; border: 1px solid var(--gold); color: var(--gold); }
         .btn-outline:hover { background: rgba(243, 186, 47, 0.1); }
 
-        /* Contract Box */
         .contract-box {
             background: var(--card-bg); border: 1px solid var(--border);
             padding: 15px 20px; border-radius: 10px; display: inline-flex;
@@ -55,30 +52,25 @@
         .copy-btn { background: #262e3d; color: #fff; border: none; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
         .copy-btn:hover { background: var(--gold); color: #000; }
 
-        /* Sections */
         section { padding: 60px 8%; max-width: 1100px; margin: auto; }
         .section-title { text-align: center; font-size: 2rem; margin-bottom: 40px; color: var(--gold); }
         
-        /* Grid Cards */
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
         .card { background: var(--card-bg); border: 1px solid var(--border); padding: 25px; border-radius: 12px; }
         .card h3 { color: var(--gold); margin-bottom: 10px; font-size: 1.2rem; }
         .card p { color: var(--text-muted); font-size: 0.95rem; }
 
-        /* About & Utility */
         .about-box { background: var(--card-bg); border: 1px solid var(--border); padding: 35px; border-radius: 12px; color: var(--text-muted); font-size: 1.05rem; }
         .about-box p { margin-bottom: 15px; }
 
-        /* Team / Founder Section */
         .team-card { max-width: 420px; margin: auto; text-align: center; background: var(--card-bg); border: 1px solid var(--border); padding: 30px; border-radius: 12px; }
-        .team-card img { width: 90px; height: 90px; border-radius: 50%; border: 2px solid var(--gold); margin-bottom: 15px; }
+        .team-card img { width: 95px; height: 95px; border-radius: 50%; border: 2px solid var(--gold); margin-bottom: 15px; object-fit: contain; background: #000; padding: 4px; }
         .team-card h3 { font-size: 1.3rem; margin-bottom: 5px; }
         .team-role { color: var(--gold); font-size: 0.95rem; margin-bottom: 15px; font-weight: 600; }
         .team-bio { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; }
 
-        /* Footer */
         footer { text-align: center; padding: 35px 8%; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; margin-top: 40px; }
-        .footer-links { display: flex; justify-content: center; gap: 20px; margin-bottom: 15px; }
+        .footer-links { display: flex; justify-content: center; gap: 20px; margin-bottom: 15px; flex-wrap: wrap; }
         .footer-links a:hover { color: var(--gold); }
     </style>
 </head>
@@ -86,26 +78,26 @@
 
     <header>
         <div class="logo-box">
-            <img src="https://telesco.pe" alt="NGMCOIN Logo">
+            <img src="logo.svg" alt="NGMCOIN">
             <span>NGMCOIN</span>
         </div>
         <nav>
             <a href="#about">About</a>
             <a href="#tokenomics">Tokenomics</a>
             <a href="#team">Founder</a>
-            <a href="https://bscscan.com" target="_blank" rel="noopener">BscScan</a>
+            <a id="nav-bsc" target="_blank" rel="noopener">BscScan</a>
         </nav>
     </header>
 
     <div class="hero">
-        <img src="https://telesco.pe" alt="NGMCOIN Official Emblem">
+        <img src="logo.svg" alt="NGMCOIN">
         <h1>Welcome to <span>NGMCOIN</span></h1>
         <p>nGmAgnify (NGMCOIN) is a transparent, community-powered digital asset deployed on BNB Smart Chain, designed for fast decentralized transactions and community engagement.</p>
         
         <div class="btn-group">
-            <a href="https://t.me" target="_blank" rel="noopener" class="btn btn-primary">Join Official Telegram</a>
-            <a href="https://bscscan.com" target="_blank" rel="noopener" class="btn btn-outline">Verify on BscScan</a>
-            <a href="https://pancakeswap.finance" target="_blank" rel="noopener" class="btn btn-outline">Trade on PancakeSwap</a>
+            <a id="btn-tg" target="_blank" rel="noopener" class="btn btn-primary">Join Official Telegram</a>
+            <a id="btn-bsc" target="_blank" rel="noopener" class="btn btn-outline">Verify on BscScan</a>
+            <a id="btn-pcs" target="_blank" rel="noopener" class="btn btn-outline">Trade on PancakeSwap</a>
         </div>
 
         <div class="contract-box">
@@ -148,14 +140,38 @@
     <section id="team">
         <h2 class="section-title">Project Leadership</h2>
         <div class="team-card">
-            <img src="https://telesco.pe" alt="NGM Founder">
+            <img src="logo.svg" alt="NGM Founder">
             <h3>NGM Founder</h3>
             <div class="team-role">Creator & Lead Developer</div>
             <p class="team-bio">Dedicated to building and managing the NGMCOIN community, smart contract deployment, and ecosystem growth on BNB Smart Chain.</p>
-            <a href="https://t.me" target="_blank" rel="noopener" class="btn btn-outline">Contact Official Channel</a>
+            <a id="team-tg" target="_blank" rel="noopener" class="btn btn-outline">Contact Official Channel</a>
         </div>
     </section>
 
     <footer>
         <div class="footer-links">
-            <a href="https://t.me" target="_blank" rel="noopener">Telegram Community</a>
+            <a id="foot-tg" target="_blank" rel="noopener">Telegram Community</a>
+            <a id="foot-bsc" target="_blank" rel="noopener">BscScan Explorer</a>
+            <a id="foot-pcs" target="_blank" rel="noopener">PancakeSwap</a>
+        </div>
+        <p>© 2026 NGMCOIN (nGmAgnify). All rights reserved. Cryptocurrency investments carry market risk; always do your own research.</p>
+    </footer>
+
+    <script>
+        const ca = "0x11E0696dDDD63076C399c3DD8C4975149E58CF2a";
+        const s = String.fromCharCode(47);
+        const tgUrl = ["https:", "", "t.me", "Ngmcoin14"].join(s);
+        const bscUrl = ["https:", "", "bscscan.com", "token", ca].join(s);
+        const pcsUrl = ["https:", "", "pancakeswap.finance", "swap?outputCurrency=" + ca].join(s);
+
+        ["btn-tg", "team-tg", "foot-tg"].forEach(id => document.getElementById(id).href = tgUrl);
+        ["nav-bsc", "btn-bsc", "foot-bsc"].forEach(id => document.getElementById(id).href = bscUrl);
+        ["btn-pcs", "foot-pcs"].forEach(id => document.getElementById(id).href = pcsUrl);
+
+        function copyContract() {
+            navigator.clipboard.writeText(ca);
+            alert("NGMCOIN Contract Address Copied: " + ca);
+        }
+    </script>
+</body>
+</html>
